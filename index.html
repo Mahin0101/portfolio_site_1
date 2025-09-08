@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mahin Ahmed — Portfolio</title>
+  <meta name="description" content="Portfolio website for Mahin Ahmed — Electrical & Electronic Engineer (HVAC/BMS), Admin/Accounts professional." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo">MA<span>.</span></a>
+      <nav id="nav" class="nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="navToggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Hello, I’m</p>
+        <h1>Mahin Ahmed</h1>
+        <h2>Electrical & Electronic Engineer • HVAC/BMS • Admin/Accounts</h2>
+        <p class="intro">I design and optimize HVAC & BMS systems, streamline operations, and love building useful automations. Have a look at my work and let’s connect.</p>
+        <div class="cta-row">
+          <a class="btn primary" href="#projects">View Projects</a>
+          <a class="btn ghost" href="#contact">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="./assets/profile.svg" alt="Illustrated avatar of Mahin Ahmed" loading="lazy" width="400" height="400"/>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section">
+    <div class="container">
+      <h3 class="section-title">About</h3>
+      <div class="about-grid">
+        <div>
+          <p>I’m a B.Sc. EEE professional with hands-on experience in HVAC projects, BMS monitoring, and pharmaceutical production support. I also explore workflow automation (n8n, Zapier) and build clean, modern web tools to solve everyday problems.</p>
+          <p>Currently based in Bangladesh, I’m preparing for interviews and expanding my skills in sales engineering and technical documentation.</p>
+        </div>
+        <ul class="chip-list">
+          <li>HVAC Design & Commissioning</li>
+          <li>BMS Monitoring (Penicillin Unit)</li>
+          <li>Calibration & Validation</li>
+          <li>Project Coordination</li>
+          <li>Automation (n8n/Zapier)</li>
+          <li>HTML • CSS • JavaScript</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="section alt">
+    <div class="container">
+      <h3 class="section-title">Projects</h3>
+      <div class="projects-grid">
+
+        <article class="card">
+          <div class="card-media" aria-hidden="true">
+            <div class="thumb">BMS</div>
+          </div>
+          <div class="card-body">
+            <h4>Cleanroom BMS Dashboard</h4>
+            <p>Built a dashboard mock-up to track differential pressure, AHU status, and alarms with simple charts and thresholds for faster decisions.</p>
+            <div class="card-actions">
+              <a class="btn small" href="#" target="_blank" rel="noopener">Live</a>
+              <a class="btn small ghost" href="#" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media" aria-hidden="true">
+            <div class="thumb">HVAC</div>
+          </div>
+          <div class="card-body">
+            <h4>HVAC Cost Estimator</h4>
+            <p>Responsive web tool to estimate tonnage, filter selection, and energy cost, tailored for >300 TR chiller systems and VRF comparisons.</p>
+            <div class="card-actions">
+              <a class="btn small" href="#" target="_blank" rel="noopener">Live</a>
+              <a class="btn small ghost" href="#" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media" aria-hidden="true">
+            <div class="thumb">AUTO</div>
+          </div>
+          <div class="card-body">
+            <h4>Ticket Reply Assistant</h4>
+            <p>Lightweight JS app that composes support replies using conversation context and extracted JSON, speeding up customer support responses.</p>
+            <div class="card-actions">
+              <a class="btn small" href="#" target="_blank" rel="noopener">Live</a>
+              <a class="btn small ghost" href="#" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <div class="container">
+      <h3 class="section-title">Contact</h3>
+      <p class="muted">I’ll try to respond within 24 hours.</p>
+      <!-- Netlify Forms: works automatically when deployed to Netlify -->
+      <form name="contact" method="POST" data-netlify="true" class="contact-form" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="contact">
+        <p class="hidden"><label>Don’t fill this out: <input name="bot-field" /></label></p>
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required placeholder="Your name" />
+        </div>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required placeholder="you@example.com" />
+        </div>
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required placeholder="How can I help?"></textarea>
+        </div>
+        <button type="submit" class="btn primary">Send Message</button>
+      </form>
+
+      <div class="socials">
+        <a href="mailto:mahin@example.com" aria-label="Email">Email</a>
+        <a href="https://github.com/mahin" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://x.com" target="_blank" rel="noopener">X</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Mahin Ahmed. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#home">Top</a>
+        <a href="./README.html">README</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./script.js" defer></script>
+</body>
+</html>
