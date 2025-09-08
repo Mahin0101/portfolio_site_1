@@ -1,0 +1,11 @@
+AI Tool Chosen and Why
+
+-For this assignment, I chose ChatGPT (GPT-5) as my AI coding assistant. I selected this tool because:
+
+-It generates clean and responsive code in HTML, CSS, and JavaScript without needing heavy frameworks.
+
+-It can produce multiple deliverables (website code, README, and this report) in one workflow.
+
+-It supports step-by-step debugging and iteration, which makes it easier for me as a beginner to refine the design.
+
+-It offers design suggestions and performance tips, not just raw code.
